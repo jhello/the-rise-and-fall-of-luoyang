@@ -1,4 +1,4 @@
-# The Fall of Luoyang (洛阳伽蓝记)
+# The Rise and Fall of Luoyang (洛阳伽蓝记)
 
 An AI-driven historical drama series project based on *Luoyang Qielan Ji* (《洛阳伽蓝记》, *A Record of Buddhist Monasteries in Luoyang*) by Yang Xuanzhi (Northern Wei).
 
