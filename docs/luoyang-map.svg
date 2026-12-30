@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1100" viewBox="0 0 1400 1100">
+  <style>
+    .title{font:700 30px 'Noto Serif SC','Source Han Serif SC',serif;fill:#2b2118}
+    .sub{font:16px 'Noto Sans SC','Source Han Sans SC',sans-serif;fill:#5a4a3a}
+    .label{font:14px 'Noto Sans SC','Source Han Sans SC',sans-serif;fill:#2b2118}
+    .small{font:12px 'Noto Sans SC','Source Han Sans SC',sans-serif;fill:#4a3d31}
+    .gate{font:13px 'Noto Sans SC','Source Han Sans SC',sans-serif;fill:#7a2e1f;font-weight:700}
+    .region{font:700 22px 'Noto Serif SC',serif;fill:#8a6a4a;opacity:.35}
+    .water{font:italic 16px serif;fill:#3a6f8f}
+    .note{font:12px sans-serif;fill:#5a4a3a}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#8a6a4a"/>
+    </marker>
+  </defs>
+  <rect width="1400" height="1100" fill="#f7f1e6"/>
+  <text x="700" y="48" text-anchor="middle" class="title">北魏洛阳城示意图</text>
+  <text x="700" y="74" text-anchor="middle" class="sub">据《洛阳伽蓝记》城门与方位记述绘制（示意，非考古实测）</text>
+
+  <!-- North arrow -->
+  <line x1="1260" y1="170" x2="1260" y2="100" stroke="#8a6a4a" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="1260" y="190" text-anchor="middle" class="label">北</text>
+
+  <!-- Outer regions labels -->
+  <text x="700" y="210" text-anchor="middle" class="region">城 北</text>
+  <text x="1085" y="520" text-anchor="middle" class="region">城 东</text>
+  <text x="315" y="520" text-anchor="middle" class="region">城 西</text>
+  <text x="700" y="860" text-anchor="middle" class="region">城 南</text>
+
+  <!-- City wall -->
+  <rect x="430" y="300" width="540" height="360" fill="#efe3c8" stroke="#7a5a3a" stroke-width="8"/>
+  <rect x="430" y="300" width="540" height="360" fill="none" stroke="#a88a63" stroke-width="2"/>
+
+  <!-- Palace / inner north area -->
+  <rect x="560" y="320" width="280" height="110" fill="#e8d7b6" stroke="#8a6a4a" stroke-width="2"/>
+  <text x="700" y="365" text-anchor="middle" class="label">宫城 / 金墉城一带</text>
+  <text x="700" y="388" text-anchor="middle" class="small">（阊阖门内御道北：瑶光寺等）</text>
+
+  <!-- Main roads -->
+  <line x1="700" y1="300" x2="700" y2="660" stroke="#d2c2a5" stroke-width="18"/>
+  <line x1="430" y1="500" x2="970" y2="500" stroke="#d2c2a5" stroke-width="10"/>
+
+  <!-- Gates (north) -->
+  <rect x="560" y="286" width="36" height="20" fill="#c98a6a"/>
+  <text x="578" y="278" text-anchor="middle" class="gate">大夏门</text>
+  <rect x="804" y="286" width="36" height="20" fill="#c98a6a"/>
+  <text x="822" y="278" text-anchor="middle" class="gate">广莫门</text>
+
+  <!-- Gates (west) -->
+  <rect x="416" y="360" width="20" height="30" fill="#c98a6a"/>
+  <text x="390" y="372" text-anchor="end" class="gate">承明门</text>
+  <rect x="416" y="430" width="20" height="30" fill="#c98a6a"/>
+  <text x="390" y="442" text-anchor="end" class="gate">阊阖门</text>
+  <rect x="416" y="500" width="20" height="30" fill="#c98a6a"/>
+  <text x="390" y="512" text-anchor="end" class="gate">西阳门</text>
+  <rect x="416" y="570" width="20" height="30" fill="#c98a6a"/>
+  <text x="390" y="582" text-anchor="end" class="gate">西明门</text>
+
+  <!-- Gates (east) -->
+  <rect x="964" y="360" width="20" height="30" fill="#c98a6a"/>
+  <text x="1010" y="372" text-anchor="start" class="gate">建春门</text>
+  <rect x="964" y="470" width="20" height="30" fill="#c98a6a"/>
+  <text x="1010" y="482" text-anchor="start" class="gate">东阳门</text>
+  <rect x="964" y="580" width="20" height="30" fill="#c98a6a"/>
+  <text x="1010" y="592" text-anchor="start" class="gate">青阳门</text>
+
+  <!-- Gates (south) -->
+  <rect x="520" y="654" width="34" height="20" fill="#c98a6a"/>
+  <text x="537" y="694" text-anchor="middle" class="gate">津阳门</text>
+  <rect x="620" y="654" width="34" height="20" fill="#c98a6a"/>
+  <text x="637" y="694" text-anchor="middle" class="gate">宣阳门</text>
+  <rect x="760" y="654" width="34" height="20" fill="#c98a6a"/>
+  <text x="777" y="694" text-anchor="middle" class="gate">平昌门</text>
+  <rect x="860" y="654" width="34" height="20" fill="#c98a6a"/>
+  <text x="877" y="694" text-anchor="middle" class="gate">开阳门</text>
+
+  <!-- Key sites inside -->
+  <circle cx="640" cy="470" r="7" fill="#7a4a2a"/>
+  <text x="652" y="466" class="label">永宁寺（宫前阊阖门南御道西）</text>
+  <circle cx="740" cy="520" r="5" fill="#7a4a2a"/>
+  <text x="750" y="536" class="small">景乐寺</text>
+  <circle cx="560" y="560" r="5" fill="#7a4a2a"/>
+  <text x="500" y="556" text-anchor="end" class="small">长秋寺/建中寺（西阳门内）</text>
+  <circle cx="820" y="430" r="5" fill="#7a4a2a"/>
+  <text x="830" y="426" class="small">昭仪尼寺（东阳门内）</text>
+  <circle cx="700" y="610" r="5" fill="#7a4a2a"/>
+  <text x="710" y="626" class="small">太社/官署区</text>
+
+  <!-- Outside north -->
+  <circle cx="700" cy="245" r="5" fill="#6b5a3a"/>
+  <text x="710" y="242" class="small">禅虚寺（大夏门御道西）</text>
+  <circle cx="860" cy="240" r="5" fill="#6b5a3a"/>
+  <text x="870" y="236" class="small">凝云寺（广莫门外）</text>
+  <text x="700" y="150" text-anchor="middle" class="small">北邙山方向（邙山寺冢）</text>
+
+  <!-- Outside east -->
+  <circle cx="1045" cy="360" r="5" fill="#6b5a3a"/>
+  <text x="1055" y="356" class="small">明悬尼寺（建春门外石桥南）</text>
+  <circle cx="1060" cy="470" r="5" fill="#6b5a3a"/>
+  <text x="1070" y="466" class="small">景兴尼寺/东石桥</text>
+  <circle cx="1075" cy="585" r="5" fill="#6b5a3a"/>
+  <text x="1085" y="581" class="small">秦太上君寺/正始寺（东阳门外）</text>
+  <circle cx="1045" cy="640" r="5" fill="#6b5a3a"/>
+  <text x="1055" y="656" class="small">平等寺（青阳门外）</text>
+
+  <!-- Outside south -->
+  <path d="M180,760 C320,730 430,790 560,770 C700,748 820,800 980,775 C1100,755 1210,780 1320,760" fill="none" stroke="#6aa7c2" stroke-width="10"/>
+  <path d="M260,910 C360,885 470,920 590,900 C730,875 860,930 980,905 C1100,885 1200,900 1280,890" fill="none" stroke="#6aa7c2" stroke-width="8"/>
+  <text x="300" y="745" class="water">洛水 (Luo River)</text>
+  <text x="350" y="895" class="water">伊水 (Yi River)</text>
+  <text x="700" y="815" text-anchor="middle" class="small">永桥 / 四夷馆 / 四夷里 / 四通市（洛水南）</text>
+
+  <circle cx="640" cy="730" r="5" fill="#6b5a3a"/>
+  <text x="640" y="722" text-anchor="middle" class="small">景明寺（宣阳门外）</text>
+  <circle cx="740" cy="730" r="5" fill="#6b5a3a"/>
+  <text x="740" y="748" text-anchor="middle" class="small">大统寺/报德寺</text>
+  <circle cx="860" cy="730" r="5" fill="#6b5a3a"/>
+  <text x="860" y="722" text-anchor="middle" class="small">龙华寺/追圣寺（开阳门外）</text>
+  <circle cx="560" cy="835" r="5" fill="#6b5a3a"/>
+  <text x="560" y="853" text-anchor="middle" class="small">圆丘/灵台/辟雍（伊洛间）</text>
+
+  <!-- Outside west -->
+  <circle cx="320" cy="430" r="5" fill="#6b5a3a"/>
+  <text x="310" y="426" text-anchor="end" class="small">冲觉寺（西明门外）</text>
+  <circle cx="300" cy="500" r="5" fill="#6b5a3a"/>
+  <text x="290" y="496" text-anchor="end" class="small">宣忠寺/宝光寺/法云寺</text>
+  <circle cx="300" cy="585" r="5" fill="#6b5a3a"/>
+  <text x="290" y="601" text-anchor="end" class="small">白马寺（西阳门外）</text>
+  <circle cx="320" cy="650" r="5" fill="#6b5a3a"/>
+  <text x="310" y="666" text-anchor="end" class="small">洛阳大市/寿丘里（王子坊）</text>
+
+  <!-- Legend -->
+  <rect x="980" y="900" width="360" height="150" rx="8" fill="#fffaf0" stroke="#cdb48a"/>
+  <text x="1000" y="930" class="label" style="font-weight:700">图例 / 说明</text>
+  <line x1="1000" y1="950" x2="1030" y2="950" stroke="#d2c2a5" stroke-width="10"/>
+  <text x="1040" y="954" class="small">御道/主要道路</text>
+  <circle cx="1015" cy="975" r="5" fill="#7a4a2a"/>
+  <text x="1040" y="979" class="small">书中提到的重要寺院/地点</text>
+  <rect x="1005" y="995" width="20" height="10" fill="#c98a6a"/>
+  <text x="1040" y="1004" class="small">城门（依序言所列）</text>
+  <text x="1000" y="1030" class="note">* 本图为阅读示意图：按《洛阳伽蓝记》方位关系整理，</text>
+  <text x="1008" y="1046" class="note">不代表考古精确比例与位置。</text>
+</svg>
