@@ -1,0 +1,13 @@
+{{header
+| title    = 附：鐵錢
+| section  = 
+| author   = 宋應星
+| previous =
+| next     =
+| notes    = {{Textquality|25%}}↑ [[天工開物]]
+}}
+<onlyinclude>
+鐵質賤甚，從古無鑄錢，起于唐藩鎮魏博諸地，銅貨不通，始冶為之，蓋斯須之計也。皇家盛時，則冶銀為豆；雜伯衰時，則鑄鐵為錢。並志博物者感慨。
+</onlyinclude> 
+
+{{PD-old}}

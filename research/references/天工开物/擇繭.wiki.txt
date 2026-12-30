@@ -1,0 +1,14 @@
+{{header
+| title    = 擇繭
+| section  = 
+| author   = 宋應星
+| previous =
+| next     =
+| notes    = {{Textquality|25%}}↑ [[天工開物]]
+}}
+<onlyinclude>
+凡取絲必用圓正獨蠶繭，則緒不亂。若雙繭並四五蠶共為繭，擇去取綿用。或以為絲，則粗甚。
+
+</onlyinclude> 
+
+{{PD-old}}

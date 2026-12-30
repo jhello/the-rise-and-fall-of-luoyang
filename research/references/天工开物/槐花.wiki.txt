@@ -1,0 +1,13 @@
+{{header
+| title    = 槐花
+| section  = 
+| author   = 宋應星
+| previous =
+| next     =
+| notes    = {{Textquality|25%}}↑ [[天工開物]]
+}}
+<onlyinclude>
+凡槐樹十餘年後方生花實。花初試未開者曰槐蕊。綠衣所需，猶紅花之成紅也。取者張度籅稠其下而承之。以水煮，一沸，漉幹，捏成餅，入染家用。既放之花，色漸入黃。收用者以石灰少許曬拌而藏之。
+</onlyinclude> 
+
+{{PD-old}}

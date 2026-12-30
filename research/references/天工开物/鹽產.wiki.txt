@@ -1,0 +1,13 @@
+{{header
+| title    = 鹽產
+| section  = 
+| author   = 宋應星
+| previous =
+| next     =
+| notes    = {{Textquality|25%}}↑ [[天工開物]]
+}}
+<onlyinclude>
+凡鹽產最不一：海、池、井、土、崖、砂石，略分六種，而東夷樹葉、西戎光明不與焉。赤縣之內，海鹵居十之八，而其二為井、池、土堿。或假人力，或由天造。總之，一經舟車窮窘，則造物應付出焉。
+</onlyinclude> 
+
+{{PD-old}}

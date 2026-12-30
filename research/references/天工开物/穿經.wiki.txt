@@ -1,0 +1,13 @@
+{{header
+| title    = 穿經
+| section  = 
+| author   = 宋應星
+| previous =
+| next     =
+| notes    = {{Textquality|25%}}↑ [[天工開物]]
+}}
+<onlyinclude>
+凡絲穿綜度經，必用四人列坐。過筘之人，手執筘耙先插以待絲至。絲過筘則兩指執定，足五七十筘，則絛結之。不亂之妙，消息全在交竹。即接斷，就絲一扯即長數寸。打結之後，依還原度，此絲本質自具之妙也。
+</onlyinclude> 
+
+{{PD-old}}

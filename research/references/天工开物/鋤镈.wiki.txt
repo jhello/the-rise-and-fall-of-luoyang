@@ -1,0 +1,13 @@
+{{header
+| title    = 鋤镈
+| section  = 
+| author   = 宋應星
+| previous =
+| next     =
+| notes    = {{Textquality|25%}}↑ [[天工開物]]
+}}
+<onlyinclude>
+凡治地生物，用锄、鎛之属，熟铁煅成，熔化生铁淋口，入水淬健，即成刚劲。每锹、锄重一斤者，淋生铁三钱为率。少则不坚，多则过刚而折。
+</onlyinclude> 
+
+{{PD-old}}

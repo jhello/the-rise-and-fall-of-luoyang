@@ -1,0 +1,13 @@
+{{header
+| title    = 硫磺 詳見《燔石》卷
+| section  = 
+| author   = 宋應星
+| previous =
+| next     =
+| notes    = {{Textquality|0%}}↑ [[天工開物]]
+}}
+<onlyinclude>
+凡硫黃，配消而後，火藥成聲。北狄無黃之國，空繁消產，故中國有嚴禁。凡燃炮，拈消與木灰為引線，黃不入內，入黃則不透關。凡碾黃難碎，每黃一兩，和消一錢同碾，則立成微塵細末也。
+</onlyinclude> 
+
+{{PD-old}}

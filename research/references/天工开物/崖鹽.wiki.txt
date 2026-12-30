@@ -1,0 +1,13 @@
+{{header
+| title    = 崖鹽
+| section  = 
+| author   = 宋應星
+| previous =
+| next     =
+| notes    = {{Textquality|25%}}↑ [[天工開物]]
+}}
+<onlyinclude>
+凡西省階、鳳等州邑，海、井交窮，其岩穴自生鹽，色如紅土，恣人刮取，不假煎練。
+</onlyinclude> 
+
+{{PD-old}}
