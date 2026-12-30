@@ -23,8 +23,6 @@
       <path d="M-22,-10 L-10,-24 L10,-24 L22,-10 Z" fill="#8b5a3a" stroke="#5a3a22" stroke-width="1"/>
       <line x1="-10" y1="-24" x2="10" y2="-24" stroke="#5a3a22" stroke-width="1"/>
       <path d="M-18,-10 Q0,-15 18,-10" fill="none" stroke="#d2b07a" stroke-width="0.9"/>
-      <line x1="0" y1="-24" x2="0" y2="-29" stroke="#5a3a22" stroke-width="1"/>
-      <path d="M-2,-29 C-1,-31 1,-31 2,-29 C1,-28 -1,-28 -2,-29 Z" fill="#7a5a3a" stroke="#5a3a22" stroke-width="0.6"/>
     </g>
 
     <!-- 北魏佛寺木塔（简笔）：方形多层木塔+梯形出檐+塔刹 -->
@@ -91,15 +89,15 @@
   <use href="#gate" x="822" y="300"/><text x="822" y="262" text-anchor="middle" class="gate">广莫门</text>
 
   <!-- 西面四门：南头起 西明门、西阳门、阊阖门、承明门（北头） -->
-  <use href="#gate" x="410" y="590"/><text x="382" y="584" text-anchor="end" class="gate">西明门</text>
-  <use href="#gate" x="410" y="520"/><text x="382" y="514" text-anchor="end" class="gate">西阳门</text>
-  <use href="#gate" x="410" y="445"/><text x="382" y="439" text-anchor="end" class="gate">阊阖门</text>
-  <use href="#gate" x="410" y="372"/><text x="382" y="366" text-anchor="end" class="gate">承明门</text>
+  <use href="#gate" x="430" y="590"/><text x="400" y="584" text-anchor="end" class="gate">西明门</text>
+  <use href="#gate" x="430" y="520"/><text x="400" y="514" text-anchor="end" class="gate">西阳门</text>
+  <use href="#gate" x="430" y="445"/><text x="400" y="439" text-anchor="end" class="gate">阊阖门</text>
+  <use href="#gate" x="430" y="372"/><text x="400" y="366" text-anchor="end" class="gate">承明门</text>
 
   <!-- 东面三门：北头建春门、东阳门、青阳门（南头） -->
-  <use href="#gate" x="990" y="388"/><text x="1018" y="382" text-anchor="start" class="gate">建春门</text>
-  <use href="#gate" x="990" y="500"/><text x="1018" y="494" text-anchor="start" class="gate">东阳门</text>
-  <use href="#gate" x="990" y="598"/><text x="1018" y="592" text-anchor="start" class="gate">青阳门</text>
+  <use href="#gate" x="970" y="388"/><text x="1000" y="382" text-anchor="start" class="gate">建春门</text>
+  <use href="#gate" x="970" y="500"/><text x="1000" y="494" text-anchor="start" class="gate">东阳门</text>
+  <use href="#gate" x="970" y="598"/><text x="1000" y="592" text-anchor="start" class="gate">青阳门</text>
 
   <!-- 南面四门：东头起 开阳门、平昌门、宣阳门、津阳门（西头） -->
   <use href="#gate" x="900" y="660"/><text x="900" y="702" text-anchor="middle" class="gate">开阳门</text>
@@ -108,10 +106,10 @@
   <use href="#gate" x="500" y="660"/><text x="500" y="702" text-anchor="middle" class="gate">津阳门</text>
 
   <!-- Key sites inside -->
-  <use href="#pagoda" x="640" y="472"/><text x="658" y="462" class="label">永宁寺</text><text x="658" y="478" class="small">（宫前阊阖门南御道西）</text>
+  <use href="#pagoda" x="640" y="478"/><text x="658" y="468" class="label">永宁寺</text><text x="658" y="484" class="small">（宫前阊阖门南御道西）</text>
   <use href="#temple" x="740" y="525"/><text x="758" y="530" class="small">景乐寺</text>
-  <use href="#temple" x="555" y="575"/><text x="540" y="592" text-anchor="end" class="small">长秋寺/建中寺</text><text x="540" y="606" text-anchor="end" class="small">（西阳门内）</text>
-  <use href="#temple" x="835" y="440"/><text x="852" y="438" class="small">昭仪尼寺</text><text x="852" y="452" class="small">（东阳门内）</text>
+  <use href="#temple" x="555" y="575"/><text x="538" y="594" text-anchor="end" class="small">长秋寺/建中寺</text><text x="538" y="608" text-anchor="end" class="small">（西阳门内）</text>
+  <use href="#temple" x="830" y="445"/><text x="846" y="440" class="small">昭仪尼寺</text><text x="846" y="454" class="small">（东阳门内）</text>
   <text x="700" y="620" text-anchor="middle" class="small">太社/官署区</text>
 
   <!-- Outside north -->
@@ -120,10 +118,10 @@
   <text x="700" y="150" text-anchor="middle" class="small">北邙(máng)山方向（邙山寺冢）</text>
 
   <!-- Outside east -->
-  <use href="#pagoda" x="1065" y="360"/><text x="1082" y="354" class="small">明悬尼寺</text><text x="1082" y="368" class="small">（建春门外石桥南）</text>
-  <use href="#temple" x="1070" y="470"/><text x="1088" y="466" class="small">景兴尼寺/东石桥</text>
+  <use href="#pagoda" x="1075" y="360"/><text x="1092" y="354" class="small">明悬尼寺</text><text x="1092" y="368" class="small">（建春门外石桥南）</text>
+  <use href="#temple" x="1085" y="470"/><text x="1103" y="474" class="small">景兴尼寺/东石桥</text>
   <use href="#temple" x="1100" y="520"/><text x="1118" y="514" class="small">秦太上君寺/正始寺</text><text x="1118" y="528" class="small">（东阳门外）</text>
-  <use href="#temple" x="1060" y="650"/><text x="1078" y="654" class="small">平等寺（青阳门外）</text>
+  <use href="#temple" x="1075" y="650"/><text x="1093" y="654" class="small">平等寺（青阳门外）</text>
 
   <!-- Rivers -->
   <path d="M180,760 C320,730 430,790 560,770 C700,748 820,800 980,775 C1100,755 1210,780 1320,760" fill="none" stroke="#6aa7c2" stroke-width="10"/>
@@ -133,13 +131,13 @@
   <text x="700" y="820" text-anchor="middle" class="small">永桥 / 四夷馆 / 四夷里 / 四通市（洛水南）</text>
 
   <!-- Outside south -->
-  <use href="#pagoda" x="640" y="740"/><text x="640" y="774" text-anchor="middle" class="small">景明寺（宣阳门外）</text>
-  <use href="#temple" x="760" y="738"/><text x="760" y="760" text-anchor="middle" class="small">大统寺/报德寺</text>
+  <use href="#pagoda" x="640" y="742"/><text x="640" y="778" text-anchor="middle" class="small">景明寺（宣阳门外）</text>
+  <use href="#temple" x="760" y="738"/><text x="760" y="766" text-anchor="middle" class="small">大统寺/报德寺</text>
   <use href="#temple" x="880" y="738"/><text x="880" y="712" text-anchor="middle" class="small">龙华寺/追圣寺（开阳门外）</text>
   <text x="560" y="845" text-anchor="middle" class="small">圆丘/灵台/辟雍（伊洛间）</text>
 
   <!-- Outside west -->
-  <use href="#temple" x="300" y="600"/><text x="282" y="596" text-anchor="end" class="small">冲觉寺（西明门外）</text>
+  <use href="#temple" x="300" y="610"/><text x="282" y="628" text-anchor="end" class="small">冲觉寺（西明门外）</text>
   <use href="#temple" x="285" y="505"/><text x="267" y="498" text-anchor="end" class="small">宣忠寺/宝光寺/法云寺</text>
   <text x="267" y="512" text-anchor="end" class="small">（西阳门外大道北）</text>
   <use href="#temple" x="285" y="585"/><text x="267" y="601" text-anchor="end" class="small">白马寺（西阳门外）</text>
