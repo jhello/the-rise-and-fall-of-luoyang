@@ -128,8 +128,8 @@
   <!-- Rivers -->
   <path d="M180,760 C320,730 430,790 560,770 C700,748 820,800 980,775 C1100,755 1210,780 1320,760" fill="none" stroke="#6aa7c2" stroke-width="10"/>
   <path d="M260,910 C360,885 470,920 590,900 C730,875 860,930 980,905 C1100,885 1200,900 1280,890" fill="none" stroke="#6aa7c2" stroke-width="8"/>
-  <text x="300" y="742" class="water">洛水 (Luo River)</text>
-  <text x="350" y="895" class="water">伊水 (Yi River)</text>
+  <text x="300" y="742" class="water">洛水</text>
+  <text x="350" y="895" class="water">伊水</text>
   <text x="700" y="820" text-anchor="middle" class="small">永桥 / 四夷馆 / 四夷里 / 四通市（洛水南）</text>
 
   <!-- Outside south -->
