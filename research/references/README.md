@@ -117,7 +117,29 @@ This directory holds the bibliography and reference materials for the *Luoyang Q
 - 北魏石窟/造像风格参考：龙门石窟（Northern Wei phases）、巩县石窟等。
 - 《洛阳伽蓝记》寺院分布示意图（可据范祥雍校注本/研究论文整理自制）。
 
-## 五、项目内使用约定（Project Notes）
+## 五、网络文章（Online Articles）
+
+- **周胤.** 《城随境迁：佛教影响下的北魏洛阳城市变迁》. 中国魏晋南北朝史学会微信公众号，2021-12-13.
+  - 链接: https://mp.weixin.qq.com/s?__biz=MzIzMjU0NzI3Mw==&mid=2247489384&idx=1&sn=0661b3d5a4abfc8850ddfd574fbdedea
+  - 本地卡片：`周胤_2021_城随境迁-佛教影响下的北魏洛阳城市变迁.md`
+  - 关键词：北魏；洛阳；佛教；寺院；《洛阳伽蓝记》
+
+- **千里快追风（微信公众号）.** 《分享图片》（图片分享帖）. 2026-07-13.
+  - 链接: https://mp.weixin.qq.com/s?__biz=MzYzNTcyMjA3Mg==&mid=2247484033&idx=1&sn=1023c4714c2e8937c88585817d83c8f4&chksm=f1abac31b3425f3471677cd9618561d1150c60e79b2b9899579c304d5730cc2d2f9b12c3fd05#rd
+  - 本地卡片：`千里快追风_2026_分享图片.md`
+  - 备注：主题为分享图片；正文以图片为主。
+
+- **是阿Y啊（小红书，内容制作/文章署名：吾汉万年；整理修改：禹涵）.** 《而青史岂能不真，魏书洛阳城～🎶》（汉魏洛阳城阊阖门图文笔记）. 2025-03-25.
+  - 链接: https://xhslink.com/o/3GddEyMCMFi （笔记页：https://www.xiaohongshu.com/discovery/item/67e26c73000000001c007d21）
+  - 本地卡片：`是阿Y啊_2025_汉魏洛阳城阊阖门.md`
+  - 备注：汉魏洛阳城阊阖门形制/考古遗址要点，含北魏重修沿革与尺寸信息。
+
+- **摇滚的贝多芬（小红书，文案/模型复原：禹涵）.** 《这座早以倒塌的塔，可能是中国最高的木塔》（永宁寺塔考古与复原笔记）. 2025-04-25.
+  - 链接: https://xhslink.com/o/5hiN0oEJ4EA （笔记页：https://www.xiaohongshu.com/discovery/item/680b0b01000000001b03b590）
+  - 本地卡片：`禹涵_2025_永宁寺塔-可能是中国最高的木塔.md`
+  - 备注：依据《洛阳伽蓝记》与永宁寺塔基考古资料（含尺寸/柱网/复原参考：曹天度九级石塔、杨鸿勋复原）。
+
+## 六、项目内使用约定（Project Notes）
 
 - `research/source_text/`：原文与校勘底本。
 - `research/translations/`：英译/现代汉语译文（注意版权）。
